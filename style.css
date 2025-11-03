@@ -1,0 +1,238 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "helvetica";
+}
+
+html,
+body {
+    height: 100vh;
+    width: 100%;
+}
+
+.warn {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#container .warn-txt {
+    font-size: 30px;
+    text-align: center;
+}
+
+#container {
+    display: none;
+}
+
+@media (max-width: 767px) {
+    .warn {
+        display: none;
+    }
+
+    #container {
+        display: block;
+        min-height: 100dvh;
+        width: 100%;
+        position: relative;
+
+    }
+
+    #black-layer {
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.1));
+        z-index: 3;
+    }
+
+    #main {
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 2;
+        background-size: cover;
+        background-position: center;
+    }
+
+    #previous {
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 1;
+        background-size: cover;
+        background-position: center;
+    }
+
+    #content {
+        position: absolute;
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        z-index: 4;
+    }
+
+    #content #nav {
+        width: 100%;
+        height: 80px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 20px;
+    }
+
+    #content #nav p {
+        font-weight: 500;
+    }
+
+    #content #nav #img-container {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        overflow: hidden;
+    }
+
+    #content #nav #img-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    #content #nav p {
+        color: white;
+        font-size: 20px;
+        word-spacing: -3px;
+    }
+
+    #content #nav #chat-icon {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.3);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+
+    #content #nav #chat-icon p {
+        color: #fff;
+        background-color: red;
+        padding: 3px;
+        border-radius: 50%;
+        position: absolute;
+        font-size: 14px;
+        right: -1px;
+        top: -2px;
+    }
+
+    #content #nav #chat-icon i {
+        font-size: 30px;
+        color: #fff;
+
+    }
+
+    #content #info {
+        min-height: 50vh;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        padding: 0 20px;
+    }
+
+    #content #info #place {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        color: #fff;
+        font-size: 18px;
+    }
+
+    #content #info #place i {
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.8);
+        padding: 5px;
+        color: black;
+    }
+
+    #content #info #name h1 {
+        font-size: 70px;
+        color: #fff;
+    }
+
+    #content #info #name h1 span {
+        opacity: 0.6;
+    }
+
+    #content #info #hobby {
+        display: flex;
+        gap: 10px;
+        font-size: 22px;
+    }
+
+    #content #info #hobby div {
+        display: flex;
+        gap: 5px;
+        background-color: rgba(255, 255, 255, 0.7);
+        padding: 5px 10px;
+        border-radius: 30px;
+    }
+
+    #content #info #bio {
+        margin-top: 10px;
+        font-size: 21px;
+        color: #fff;
+    }
+
+    #content #info #bio p {
+        line-height: 30px;
+        text-align: left;
+    }
+
+    #content #info #buttons {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    #content #info #buttons button {
+        height: 70px;
+        width: 50%;
+        border: none;
+        border-radius: 10px;
+    }
+
+    #content #info #buttons #btn1 {
+        background-color: #dadada;
+    }
+
+    #content #info #buttons #btn2 {
+        background-color: rgb(250, 52, 52);
+        color: #fff;
+    }
+
+    #content #info #buttons button i {
+        font-size: 45px;
+        font-weight: 900;
+    }
+
+    .animation {
+        overflow: hidden;
+    }
+}
